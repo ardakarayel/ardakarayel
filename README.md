@@ -1,11 +1,16 @@
-- 👋 Hi, I’m @ardakarayel
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Arda Karayel
 
-<!---
-ardakarayel/ardakarayel is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-hbf
+Computer Science & Engineering student at Sabancı University.
+
+Interested in AI engineering, large language models and agentic systems.
+
+## Selected Projects
+
+- **Music Reactive LED** — Real-time audio analysis and smart lighting control.
+- **ReaderCrab** — Mobile reading application.
+- **Subtitle Translator** — Automated transcription and translation using Whisper and FFmpeg.
+
+## Current Work
+
+- LLM routing and reasoning systems.
+- Fine-tuning open-weight language models with SnapticAI.
