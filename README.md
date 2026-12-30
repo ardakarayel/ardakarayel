@@ -16,4 +16,4 @@ I study Computer Science and Industrial Engineering at Sabancı University. I'm 
 
 ## Get in touch
 
-Email me at [ardakarayel033@gmail.com](mailto:ardakarayel033@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/arda-karayel-7854b0255).
+Email me at [arda.karayel@sabanciuniv.edu](mailto:arda.karayel@sabanciuniv.edu) or find me on [LinkedIn](https://www.linkedin.com/in/arda-karayel-7854b0255).
